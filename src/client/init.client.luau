@@ -7,7 +7,6 @@ for _, script in script.controllers:GetChildren() do
         local controller = require(script)
 
         if controller.new then
-            print("Initializing " .. script.Name)
             controller = controller.new()
         end
     end
